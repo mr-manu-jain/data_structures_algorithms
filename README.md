@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1468-calculate-salaries](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1468-calculate-salaries) |
 | [1677-products-worth-over-invoices](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1677-products-worth-over-invoices) |
 | [1841-league-statistics](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1841-league-statistics) |
+| [3436-find-valid-emails](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/3436-find-valid-emails) |
 ## Math
 |  |
 | ------- |
