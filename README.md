@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1421-npv-queries](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1421-npv-queries) |
 | [1435-create-a-session-bar-chart](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1435-create-a-session-bar-chart) |
 | [1468-calculate-salaries](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1468-calculate-salaries) |
+| [1511-customer-order-frequency](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1511-customer-order-frequency) |
 | [1677-products-worth-over-invoices](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1677-products-worth-over-invoices) |
 | [1841-league-statistics](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1841-league-statistics) |
 | [3436-find-valid-emails](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/3436-find-valid-emails) |
