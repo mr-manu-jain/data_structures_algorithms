@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0005-longest-palindromic-substring) |
 | [0224-basic-calculator](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0224-basic-calculator) |
 | [0443-string-compression](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0443-string-compression) |
 ## Stack
@@ -113,10 +114,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0005-longest-palindromic-substring) |
 | [1997-first-day-where-you-have-been-in-all-the-rooms](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/1997-first-day-where-you-have-been-in-all-the-rooms) |
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0005-longest-palindromic-substring) |
 | [0443-string-compression](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0443-string-compression) |
 ## Greedy
 |  |
@@ -126,4 +129,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0002-add-two-numbers) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/mr-manu-jain/data_structures_algorithms/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
